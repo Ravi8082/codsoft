@@ -13,7 +13,7 @@
     <header class="intro">
       <p class="label">CODSOFT / NUMBER GAME</p>
       <h1>Guess the<br>number.</h1>
-      <p>Find the hidden number from <strong>1 to 100</strong> in five tries. Each guess gets a higher or lower hint.</p>
+      <p>Find the hidden number from <strong>1 to 100</strong> in five tries. Watch the hint meter heat up as you get closer.</p>
     </header>
     <section class="game" aria-label="Play the number game">
       <div class="stats">
@@ -27,7 +27,14 @@
           <button id="submit" type="submit">Guess</button>
         </div>
       </form>
-      <p id="feedback" role="status">Enter a number to start.</p>
+      <div id="feedback" data-state="ready" role="status" aria-atomic="true">
+        <div class="hint-meter" aria-hidden="true">
+          <span class="label">Guess radar</span>
+          <span class="meter-segments"><span></span><span></span><span></span></span>
+        </div>
+        <strong id="feedback-title">Ready to play?</strong>
+        <p id="feedback-detail">Enter a number to start.</p>
+      </div>
       <button id="new-round" type="button">New round</button>
       <noscript><p>Enable JavaScript to play.</p></noscript>
     </section>
