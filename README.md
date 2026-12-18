@@ -1,6 +1,6 @@
 # Number Game
 
-Guess a number from 1 to 100 in five tries. Each incorrect guess gives a higher or lower hint. Correct guesses earn more points when you use fewer tries, and your score carries across rounds until you reload the page.
+Guess a number from 1 to 100 in five tries. The hint meter shows “Too close!” when you’re 1–3 away, “Close!” when you’re 4–10 away, and “Far away” otherwise. While you have tries left, it also tells you whether to guess higher or lower. Correct guesses earn more points when you use fewer tries, and your score carries across rounds until you reload the page.
 
 ## Play in a browser
 
