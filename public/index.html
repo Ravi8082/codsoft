@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Number Hunt — A guessing game</title>
+    <meta name="description" content="Find the hidden number from 1 to 100 in five guesses.">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/game.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <span><span class="marker" aria-hidden="true"></span> Number Hunt</span>
+        <span>Field guide / 01</span>
+      </header>
+
+      <div class="layout">
+        <section class="intro" aria-labelledby="title">
+          <p class="eyebrow">The five-guess challenge</p>
+          <h1 id="title">Find the<br><em>number.</em></h1>
+          <p>Somewhere between <strong>1 and 100</strong> is a hidden number. You have five guesses. Each miss tells you which way to go.</p>
+          <div class="ruler" aria-hidden="true"><span>01</span><span>50</span><span>100</span></div>
+        </section>
+
+        <section class="ticket" aria-labelledby="round-title">
+          <header class="ticket-header">
+            <h2 id="round-title">Round <span id="round">01</span></h2>
+            <p>Total score <strong id="score">0</strong></p>
+          </header>
+          <div class="ticket-body">
+            <div class="attempts">
+              <p><strong id="remaining">5</strong> guesses left</p>
+              <div id="slots" class="slots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <form id="guess-form" novalidate>
+              <label for="guess">Your guess</label>
+              <div class="controls">
+                <input id="guess" type="number" inputmode="numeric" min="1" max="100" step="1" required placeholder="1–100" aria-describedby="feedback">
+                <button id="submit-guess" type="submit">Check guess <span aria-hidden="true">→</span></button>
+              </div>
+            </form>
+            <p id="feedback" class="feedback" role="status">Make a guess to get your first clue.</p>
+            <button id="next-round" class="next" type="button" hidden>Play another round <span aria-hidden="true">↗</span></button>
+            <noscript><p>Enable JavaScript to play Number Hunt.</p></noscript>
+          </div>
+        </section>
+      </div>
+      <footer class="footer">A first-try win earns 5 points. Each extra guess costs one point.</footer>
+    </main>
+  </body>
+</html>
