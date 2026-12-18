@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142e27">
+  <title>Number Game</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./game.js" defer></script>
+</head>
+<body>
+  <main class="board">
+    <header class="intro">
+      <p class="label">CODSOFT / NUMBER GAME</p>
+      <h1>Guess the<br>number.</h1>
+      <p>Find the hidden number from <strong>1 to 100</strong> in five tries. Each guess gets a higher or lower hint.</p>
+    </header>
+    <section class="game" aria-label="Play the number game">
+      <div class="stats">
+        <p><span class="label">Tries left</span><strong id="tries">5</strong></p>
+        <p><span class="label">Total score</span><strong id="score">0</strong></p>
+      </div>
+      <form id="guess-form" novalidate>
+        <label for="guess">Your guess</label>
+        <div class="controls">
+          <input id="guess" type="number" min="1" max="100" step="1" inputmode="numeric" required aria-describedby="feedback" placeholder="1–100">
+          <button id="submit" type="submit">Guess</button>
+        </div>
+      </form>
+      <p id="feedback" role="status">Enter a number to start.</p>
+      <button id="new-round" type="button">New round</button>
+      <noscript><p>Enable JavaScript to play.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
